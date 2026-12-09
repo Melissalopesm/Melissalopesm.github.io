@@ -1,3 +1,3 @@
 # Portfólio
 
-Site pessoal de Melissa Lopes: https://melissalopesm.me
+Site pessoal de Melissa Lopes: https://melissalopesm.github.io

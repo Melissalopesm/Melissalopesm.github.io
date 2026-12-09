@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Melissa Lopes — web developer & creative coder</title>
 <meta name="description" content="Portfólio de Melissa Lopes, desenvolvedora front-end júnior e creative coder em São Paulo. Código que vira arte generativa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://melissalopesm.github.io/">
+<meta property="og:image" content="https://melissalopesm.github.io/imagens/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Melissa Lopes — web developer & creative coder">
 <meta property="og:description" content="Código que vira arte generativa. Front-end com caimento perfeito.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -146,12 +152,15 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
 @media(max-width:820px){.card.wide{flex-direction:column}.card.wide .thumbs{width:100%}}
 nav ul button{font-family:var(--mono);font-size:.78rem;font-weight:600;border:1.5px solid var(--pink);background:transparent;color:var(--pink);border-radius:999px;padding:3px 11px;cursor:pointer}
 nav ul button:hover{background:var(--pink);color:#fff}
+nav ul a.in{background:var(--pink);color:#fff;font-weight:600;border-radius:999px;padding:5px 13px}
+nav ul a.in:hover{color:#fff;opacity:.85}
+@media(max-width:620px){nav ul li:has(a[href="#sobre"]),nav ul li:has(a[href="#stack"]),nav ul li:has(a[href="#destaque"]){display:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">&lt;lissa/&gt;</a>
-  <ul><li><a href="#sobre">sobre</a></li><li><a href="#destaque">destaque</a></li><li><a href="#projetos">projetos</a></li><li><a href="#stack">stack</a></li><li><a href="#contato">contato</a></li><li><button id="lang" type="button" aria-label="View in English">EN</button></li></ul>
+  <ul><li><a href="#sobre">sobre</a></li><li><a href="#destaque">destaque</a></li><li><a href="#projetos">projetos</a></li><li><a href="#stack">stack</a></li><li><a href="#contato">contato</a></li><li><a class="in" href="https://www.linkedin.com/in/melissalopesm/" target="_blank" rel="noopener">LinkedIn</a></li><li><button id="lang" type="button" aria-label="View in English">EN</button></li></ul>
 </div></nav>
 
 <header class="hero" id="top">
@@ -163,6 +172,7 @@ nav ul button:hover{background:var(--pink);color:#fff}
     <span class="seek">✦ <b>Desenvolvedora front-end júnior</b> em busca de oportunidades</span>
     <div class="cta">
       <a class="btn fill" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://www.linkedin.com/in/melissalopesm/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/Melissalopesm" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>

@@ -458,13 +458,16 @@ const I18N=new Map([
   ["Privacidade (LGPD): política, aceite no cadastro, download e exclusão dos dados.","Privacy (LGPD): policy, consent at sign-up, data download and deletion."],
   ["Sem framework: HTML, CSS e JavaScript puros.","No framework: plain HTML, CSS and JavaScript."],
   ["// código privado; no momento o site não está no ar.","// private code; the site is not online at the moment."],
+  ["Testar a demonstração","Try the demo"],
+  ["Código da demo","Demo code"],
+  ["// demonstração com dados fictícios: entre como visitante, aluno ou professor pela faixa no topo. O código do site real é privado.","// demo with fictitious data: sign in as visitor, student or teacher using the bar at the top. The real site's code is private."],
   ["Minha <span>stack</span>","My <span>stack</span>"],
   ["O que uso e estudo no dia a dia.","What I use and study day to day."],
   ["IA &amp; agentes","AI &amp; agents"],
   ["Vamos <span>conversar?</span>","Let's <span>talk?</span>"],
   ["Tem um projeto, uma vaga ou só quer trocar ideia sobre arte e código? Me chama.","Got a project, a job opening, or just want to chat about art and code? Get in touch."]
 ]);
-const ALT_EN={"erp-dashboard.jpg": "Dashboard: batches in sewing and finishing, delayed ones, workshop timeline and upcoming returns (values blurred)", "erp-costura.jpg": "Sewing screen: batches at the workshops, deadlines and logging the return", "erp-tarefas.jpg": "Tasks screen on desktop: list with priority, status and deadline", "erp-mensagens.jpg": "Messages screen on desktop: team conversations", "erp-celular-inicio.jpg": "Home screen on an Android phone with production indicators", "erp-celular-tarefas.jpg": "Tasks on an Android phone", "erp-celular-mensagens.jpg": "Messages on an Android phone", "aulas-agendamento.jpg": "Booking screen: language, lesson type, day and time", "aulas-cadastro.jpg": "Student sign-up screen with privacy policy consent"};
+const ALT_EN={"erp-dashboard.jpg": "Dashboard: batches in sewing and finishing, delayed ones, workshop timeline and upcoming returns (values blurred)", "erp-costura.jpg": "Sewing screen: batches at the workshops, deadlines and logging the return", "erp-tarefas.jpg": "Tasks screen on desktop: list with priority, status and deadline", "erp-mensagens.jpg": "Messages screen on desktop: team conversations", "erp-celular-inicio.jpg": "Home screen on an Android phone with production indicators", "erp-celular-tarefas.jpg": "Tasks on an Android phone", "erp-celular-mensagens.jpg": "Messages on an Android phone", "aulas-agendamento.jpg": "Booking screen: language, lesson type, day and time", "aulas-cadastro.jpg": "Student sign-up screen with privacy policy consent", "aulas-area-do-aluno.jpg": "Student area: upcoming lessons, payment status and Pix key", "aulas-professor-agenda.jpg": "Teacher dashboard: schedule with lessons to mark attendance and log payment", "aulas-professor-financeiro.jpg": "Monthly finances: amount received, lessons taught and open balances", "aulas-professor-horarios.jpg": "Teacher weekly availability grid"};
 const norm=t=>t.trim().replace(/\s+/g,' ');
 document.querySelectorAll('body *').forEach(el=>{
   if(['SCRIPT','STYLE','CANVAS','IMG','DIALOG'].includes(el.tagName)||el.closest('dialog')||el.parentElement.closest('[data-pt]'))return;

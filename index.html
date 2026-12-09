@@ -114,6 +114,15 @@ footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.
 .shot-mobile{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:14px;margin-top:16px;justify-content:center}
 .cap{display:block;margin-top:6px;font-size:.75rem;color:var(--muted);font-family:var(--mono)}
 @media(max-width:820px){.shot-row{grid-template-columns:1fr}.shot-mobile{grid-template-columns:repeat(3,1fr)}}
+
+.shot-row{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.shot-row{grid-template-columns:repeat(2,1fr)}}
+.shots a{cursor:zoom-in}
+dialog#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
+#lb img{display:block;max-width:96vw;max-height:88vh;width:auto;height:auto;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
+#lb .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:1.3rem;cursor:pointer;line-height:1}
+#lb .t{margin-top:10px;text-align:center;color:#ffeaf4;font-family:var(--mono);font-size:.8rem}
 </style>
 </head>
 <body>
@@ -188,21 +197,18 @@ footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.
     </ul>
     <div class="shots">
       <h4>// telas do sistema (valores reais desfocados)</h4>
-      <div class="shot-hero">
-        <a href="imagens/erp-dashboard.jpg" target="_blank" rel="noopener"><img src="imagens/erp-dashboard.jpg" alt="Dashboard: fichas na costura e no acabamento, atrasadas, linha do tempo das oficinas e próximos retornos (valores desfocados)" loading="lazy" width="1176" height="900"></a>
-        <span class="cap">Dashboard: o que está em cada etapa, atrasos, linha do tempo das oficinas e próximos retornos.</span>
-      </div>
       <div class="shot-row">
-        <div><a href="imagens/erp-costura.jpg" target="_blank" rel="noopener"><img src="imagens/erp-costura.jpg" alt="Tela de costura: fichas nas oficinas, prazo e lançamento da volta" loading="lazy" width="1176" height="900"></a><span class="cap">Costura: prazos e retorno das oficinas</span></div>
-        <div><a href="imagens/erp-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-tarefas.jpg" alt="Tela de tarefas no computador: lista com prioridade, status e prazo" loading="lazy" width="1176" height="900"></a><span class="cap">Tarefas com prioridade e prazo</span></div>
-        <div><a href="imagens/erp-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-mensagens.jpg" alt="Tela de mensagens no computador: conversas da equipe" loading="lazy" width="1176" height="900"></a><span class="cap">Mensagens da equipe</span></div>
+        <div><a href="imagens/erp-dashboard.jpg" ><img src="imagens/erp-dashboard.jpg" alt="Dashboard: fichas na costura e no acabamento, atrasadas, linha do tempo das oficinas e próximos retornos (valores desfocados)" loading="lazy" width="1176" height="900"></a><span class="cap">Dashboard: etapas, atrasos e linha do tempo</span></div>
+        <div><a href="imagens/erp-costura.jpg" ><img src="imagens/erp-costura.jpg" alt="Tela de costura: fichas nas oficinas, prazo e lançamento da volta" loading="lazy" width="1176" height="900"></a><span class="cap">Costura: prazos e retorno das oficinas</span></div>
+        <div><a href="imagens/erp-tarefas.jpg" ><img src="imagens/erp-tarefas.jpg" alt="Tela de tarefas no computador: lista com prioridade, status e prazo" loading="lazy" width="1176" height="900"></a><span class="cap">Tarefas com prioridade e prazo</span></div>
+        <div><a href="imagens/erp-mensagens.jpg" ><img src="imagens/erp-mensagens.jpg" alt="Tela de mensagens no computador: conversas da equipe" loading="lazy" width="1176" height="900"></a><span class="cap">Mensagens da equipe</span></div>
       </div>
       <div class="shot-mobile">
-        <div><a href="imagens/erp-celular-inicio.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-inicio.jpg" alt="Início no celular Android com os indicadores da produção" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: início</span></div>
-        <div><a href="imagens/erp-celular-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-tarefas.jpg" alt="Tarefas no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: tarefas</span></div>
-        <div><a href="imagens/erp-celular-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-mensagens.jpg" alt="Mensagens no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: mensagens</span></div>
+        <div><a href="imagens/erp-celular-inicio.jpg" ><img src="imagens/erp-celular-inicio.jpg" alt="Início no celular Android com os indicadores da produção" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: início</span></div>
+        <div><a href="imagens/erp-celular-tarefas.jpg" ><img src="imagens/erp-celular-tarefas.jpg" alt="Tarefas no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: tarefas</span></div>
+        <div><a href="imagens/erp-celular-mensagens.jpg" ><img src="imagens/erp-celular-mensagens.jpg" alt="Mensagens no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: mensagens</span></div>
       </div>
-      <small>Computador (Windows) e celular (Android), a partir do mesmo código. Quantidades e códigos de produção foram desfocados. Clique para ampliar.</small>
+      <small>Computador (Windows) e celular (Android), a partir do mesmo código. Quantidades e códigos de produção foram desfocados. Clique em uma imagem para ampliar.</small>
     </div>
   </div>
   <div class="feature alt reveal">
@@ -292,6 +298,7 @@ footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.
 
 <footer>© <span id="y"></span> Melissa Lopes · feito com código e 💗</footer>
 
+<dialog id="lb" aria-label="Imagem ampliada"><button class="x" type="button" aria-label="Fechar">×</button><img alt=""><div class="t"></div></dialog>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 // reveal on scroll
@@ -328,6 +335,12 @@ function frame(t){
   if(!reduce)requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+
+// lightbox: amplia a imagem sem sair do site
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbt=lb.querySelector('.t');
+document.querySelectorAll('.shots a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const im=a.querySelector('img');lbi.src=a.getAttribute('href');lbi.alt=im.alt;lbt.textContent=im.alt;lb.showModal()}));
+lb.addEventListener('click',e=>{if(e.target!==lbi)lb.close()});
+lb.querySelector('.x').addEventListener('click',()=>lb.close());
 </script>
 </body>
 </html>

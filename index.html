@@ -136,6 +136,10 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
 .card.wide .thumbs a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;transition:transform .2s}
 .card.wide .thumbs a:hover{transform:translateY(-3px)}
 .card.wide .thumbs img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.card.wide .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:420px;margin-top:4px}
+.card.wide .phones a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;transition:transform .2s}
+.card.wide .phones a:hover{transform:translateY(-3px)}
+.card.wide .phones img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top}
 .card.wide .note{font-family:var(--mono);font-size:.76rem;color:var(--muted)}
 .card.wide .links{display:flex;flex-wrap:wrap;gap:10px}
 .card.wide .links .btn{padding:9px 18px;font-size:.9rem}
@@ -304,6 +308,11 @@ nav ul button:hover{background:var(--pink);color:#fff}
         <div class="chips"><span class="chip">JavaScript</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Cloudflare Pages</span></div>
         <div class="links"><a class="btn fill" href="https://melissalopesm.github.io/aulas-marcelo-demo/" target="_blank" rel="noopener">Testar a demonstração</a><a class="btn" href="https://github.com/Melissalopesm/aulas-marcelo-demo" target="_blank" rel="noopener">Código da demo</a></div>
         <span class="note">// demonstração com dados fictícios: entre como visitante, aluno ou professor pela faixa no topo. O código do site real é privado.</span>
+        <div class="phones">
+          <a href="imagens/aulas-celular-inicio.jpg" data-zoom><img src="imagens/aulas-celular-inicio.jpg" alt="Celular: página inicial com apresentação do professor" loading="lazy" width="780" height="1688"></a>
+          <a href="imagens/aulas-celular-agendamento.jpg" data-zoom><img src="imagens/aulas-celular-agendamento.jpg" alt="Celular: escolha do dia e horário e resumo do agendamento" loading="lazy" width="780" height="1688"></a>
+          <a href="imagens/aulas-celular-agenda.jpg" data-zoom><img src="imagens/aulas-celular-agenda.jpg" alt="Celular: agenda do professor" loading="lazy" width="780" height="1688"></a>
+        </div>
       </div>
       <div class="thumbs">
         <a href="imagens/aulas-agendamento.jpg" data-zoom><img src="imagens/aulas-agendamento.jpg" alt="Tela de agendamento: idioma, tipo de aula, dia e horário" loading="lazy" width="1400" height="1051"></a>
@@ -467,7 +476,7 @@ const I18N=new Map([
   ["Vamos <span>conversar?</span>","Let's <span>talk?</span>"],
   ["Tem um projeto, uma vaga ou só quer trocar ideia sobre arte e código? Me chama.","Got a project, a job opening, or just want to chat about art and code? Get in touch."]
 ]);
-const ALT_EN={"erp-dashboard.jpg": "Dashboard: batches in sewing and finishing, delayed ones, workshop timeline and upcoming returns (values blurred)", "erp-costura.jpg": "Sewing screen: batches at the workshops, deadlines and logging the return", "erp-tarefas.jpg": "Tasks screen on desktop: list with priority, status and deadline", "erp-mensagens.jpg": "Messages screen on desktop: team conversations", "erp-celular-inicio.jpg": "Home screen on an Android phone with production indicators", "erp-celular-tarefas.jpg": "Tasks on an Android phone", "erp-celular-mensagens.jpg": "Messages on an Android phone", "aulas-agendamento.jpg": "Booking screen: language, lesson type, day and time", "aulas-cadastro.jpg": "Student sign-up screen with privacy policy consent", "aulas-area-do-aluno.jpg": "Student area: upcoming lessons, payment status and Pix key", "aulas-professor-agenda.jpg": "Teacher dashboard: schedule with lessons to mark attendance and log payment", "aulas-professor-financeiro.jpg": "Monthly finances: amount received, lessons taught and open balances", "aulas-professor-horarios.jpg": "Teacher weekly availability grid"};
+const ALT_EN={"erp-dashboard.jpg": "Dashboard: batches in sewing and finishing, delayed ones, workshop timeline and upcoming returns (values blurred)", "erp-costura.jpg": "Sewing screen: batches at the workshops, deadlines and logging the return", "erp-tarefas.jpg": "Tasks screen on desktop: list with priority, status and deadline", "erp-mensagens.jpg": "Messages screen on desktop: team conversations", "erp-celular-inicio.jpg": "Home screen on an Android phone with production indicators", "erp-celular-tarefas.jpg": "Tasks on an Android phone", "erp-celular-mensagens.jpg": "Messages on an Android phone", "aulas-agendamento.jpg": "Booking screen: language, lesson type, day and time", "aulas-cadastro.jpg": "Student sign-up screen with privacy policy consent", "aulas-area-do-aluno.jpg": "Student area: upcoming lessons, payment status and Pix key", "aulas-professor-agenda.jpg": "Teacher dashboard: schedule with lessons to mark attendance and log payment", "aulas-professor-financeiro.jpg": "Monthly finances: amount received, lessons taught and open balances", "aulas-professor-horarios.jpg": "Teacher weekly availability grid", "aulas-celular-inicio.jpg": "Phone: home page introducing the teacher", "aulas-celular-agendamento.jpg": "Phone: choosing day and time, with the booking summary", "aulas-celular-agenda.jpg": "Phone: teacher schedule"};
 const norm=t=>t.trim().replace(/\s+/g,' ');
 document.querySelectorAll('body *').forEach(el=>{
   if(['SCRIPT','STYLE','CANVAS','IMG','DIALOG'].includes(el.tagName)||el.closest('dialog')||el.parentElement.closest('[data-pt]'))return;

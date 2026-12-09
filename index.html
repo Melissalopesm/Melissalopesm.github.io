@@ -137,6 +137,8 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
 .card.wide .thumbs a:hover{transform:translateY(-3px)}
 .card.wide .thumbs img{display:block;width:100%;height:auto}
 .card.wide .note{font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+.card.wide .links{display:flex;flex-wrap:wrap;gap:10px}
+.card.wide .links .btn{padding:9px 18px;font-size:.9rem}
 @media(max-width:820px){.card.wide{flex-direction:column}.card.wide .thumbs{width:100%}}
 </style>
 </head>
@@ -298,7 +300,8 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
           <li>Sem framework: HTML, CSS e JavaScript puros.</li>
         </ul>
         <div class="chips"><span class="chip">JavaScript</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Cloudflare Pages</span></div>
-        <span class="note">// código privado; no momento o site não está no ar.</span>
+        <div class="links"><a class="btn fill" href="https://melissalopesm.github.io/aulas-marcelo-demo/" target="_blank" rel="noopener">Testar a demonstração</a><a class="btn" href="https://github.com/Melissalopesm/aulas-marcelo-demo" target="_blank" rel="noopener">Código da demo</a></div>
+        <span class="note">// demonstração com dados fictícios: entre como visitante, aluno ou professor pela faixa no topo. O código do site real é privado.</span>
       </div>
       <div class="thumbs">
         <a href="imagens/aulas-agendamento.jpg" data-zoom><img src="imagens/aulas-agendamento.jpg" alt="Tela de agendamento: idioma, tipo de aula, dia e horário" loading="lazy" width="1400" height="1051"></a>

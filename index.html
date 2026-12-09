@@ -105,6 +105,15 @@ footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.
 .caps li{font-size:.9rem;color:var(--muted);padding-left:18px;position:relative}
 .caps li::before{content:"●";position:absolute;left:0;color:var(--soft);font-size:.6rem;top:.45em}
 .caps b{color:var(--ink);font-weight:600}
+
+.shot-hero{margin-bottom:16px}
+.shot-hero a,.shot-row a,.shot-mobile a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s;background:var(--bg)}
+.shot-hero a:hover,.shot-row a:hover,.shot-mobile a:hover{transform:translateY(-4px);box-shadow:0 12px 28px -14px color-mix(in srgb,var(--pink) 50%,transparent)}
+.shot-hero img,.shot-row img,.shot-mobile img{display:block;width:100%;height:auto}
+.shot-row{grid-template-columns:repeat(3,1fr)}
+.shot-mobile{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:14px;margin-top:16px;justify-content:center}
+.cap{display:block;margin-top:6px;font-size:.75rem;color:var(--muted);font-family:var(--mono)}
+@media(max-width:820px){.shot-row{grid-template-columns:1fr}.shot-mobile{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -178,14 +187,22 @@ footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.
       <li><b>Segurança e backup:</b> acesso por linha no banco, histórico de alterações, exclusão recuperável e backup diário cifrado.</li>
     </ul>
     <div class="shots">
-      <h4>// telas do sistema (dados de exemplo)</h4>
-      <div class="shot-row">
-        <a href="imagens/erp-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-tarefas.jpg" alt="Tela de tarefas no computador: lista com prioridade, status e prazo" loading="lazy" width="1176" height="900"></a>
-        <a href="imagens/erp-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-mensagens.jpg" alt="Tela de mensagens no computador: conversas da equipe" loading="lazy" width="1176" height="900"></a>
-        <a href="imagens/erp-celular-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-tarefas.jpg" alt="Tarefas no celular Android" loading="lazy" width="780" height="1688"></a>
-        <a href="imagens/erp-celular-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-mensagens.jpg" alt="Mensagens no celular Android" loading="lazy" width="780" height="1688"></a>
+      <h4>// telas do sistema (valores reais desfocados)</h4>
+      <div class="shot-hero">
+        <a href="imagens/erp-dashboard.jpg" target="_blank" rel="noopener"><img src="imagens/erp-dashboard.jpg" alt="Dashboard: fichas na costura e no acabamento, atrasadas, linha do tempo das oficinas e próximos retornos (valores desfocados)" loading="lazy" width="1176" height="900"></a>
+        <span class="cap">Dashboard: o que está em cada etapa, atrasos, linha do tempo das oficinas e próximos retornos.</span>
       </div>
-      <small>Computador (Windows) e celular (Android), a partir do mesmo código. Clique para ampliar.</small>
+      <div class="shot-row">
+        <div><a href="imagens/erp-costura.jpg" target="_blank" rel="noopener"><img src="imagens/erp-costura.jpg" alt="Tela de costura: fichas nas oficinas, prazo e lançamento da volta" loading="lazy" width="1176" height="900"></a><span class="cap">Costura: prazos e retorno das oficinas</span></div>
+        <div><a href="imagens/erp-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-tarefas.jpg" alt="Tela de tarefas no computador: lista com prioridade, status e prazo" loading="lazy" width="1176" height="900"></a><span class="cap">Tarefas com prioridade e prazo</span></div>
+        <div><a href="imagens/erp-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-mensagens.jpg" alt="Tela de mensagens no computador: conversas da equipe" loading="lazy" width="1176" height="900"></a><span class="cap">Mensagens da equipe</span></div>
+      </div>
+      <div class="shot-mobile">
+        <div><a href="imagens/erp-celular-inicio.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-inicio.jpg" alt="Início no celular Android com os indicadores da produção" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: início</span></div>
+        <div><a href="imagens/erp-celular-tarefas.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-tarefas.jpg" alt="Tarefas no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: tarefas</span></div>
+        <div><a href="imagens/erp-celular-mensagens.jpg" target="_blank" rel="noopener"><img src="imagens/erp-celular-mensagens.jpg" alt="Mensagens no celular Android" loading="lazy" width="780" height="1688"></a><span class="cap">Celular: mensagens</span></div>
+      </div>
+      <small>Computador (Windows) e celular (Android), a partir do mesmo código. Quantidades e códigos de produção foram desfocados. Clique para ampliar.</small>
     </div>
   </div>
   <div class="feature alt reveal">

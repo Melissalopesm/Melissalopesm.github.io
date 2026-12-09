@@ -492,6 +492,8 @@ function setLang(l){
   document.querySelectorAll('img[data-alt-pt]').forEach(im=>{im.alt=l==='en'?im.dataset.altEn:im.dataset.altPt});
   foot.innerHTML=FOOT[l];
   document.querySelectorAll('a[href*="aulas-marcelo-demo/"]').forEach(a=>{a.href='https://melissalopesm.github.io/aulas-marcelo-demo/?lang='+l});
+  // prints do projeto de aulas: em inglês, usa a versão "-en" de cada imagem
+  document.querySelectorAll('img[src^="imagens/aulas-"]').forEach(im=>{const pt=im.dataset.srcPt||(im.dataset.srcPt=im.getAttribute('src'));const s=l==='en'?pt.replace(/\.jpg$/,'-en.jpg'):pt;im.setAttribute('src',s);const a=im.closest('a');if(a)a.setAttribute('href',s)});
   langBtn.textContent=l==='en'?'PT':'EN';langBtn.setAttribute('aria-label',l==='en'?'Ver em português':'View in English');
   try{localStorage.setItem('lang',l)}catch(e){}
 }

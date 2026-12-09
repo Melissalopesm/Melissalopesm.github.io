@@ -306,7 +306,7 @@ nav ul button:hover{background:var(--pink);color:#fff}
           <li>Sem framework: HTML, CSS e JavaScript puros.</li>
         </ul>
         <div class="chips"><span class="chip">JavaScript</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Cloudflare Pages</span></div>
-        <div class="links"><a class="btn fill" href="https://melissalopesm.github.io/aulas-marcelo-demo/" target="_blank" rel="noopener">Testar a demonstração</a><a class="btn" href="https://github.com/Melissalopesm/aulas-marcelo-demo" target="_blank" rel="noopener">Código da demo</a></div>
+        <div class="links"><a class="btn fill" href="https://melissalopesm.github.io/aulas-marcelo-demo/?lang=pt" target="_blank" rel="noopener">Testar a demonstração</a><a class="btn" href="https://github.com/Melissalopesm/aulas-marcelo-demo" target="_blank" rel="noopener">Código da demo</a></div>
         <span class="note">// demonstração com dados fictícios: entre como visitante, aluno ou professor pela faixa no topo. O código do site real é privado.</span>
         <div class="phones">
           <a href="imagens/aulas-celular-inicio.jpg" data-zoom><img src="imagens/aulas-celular-inicio.jpg" alt="Celular: página inicial com apresentação do professor" loading="lazy" width="780" height="1688"></a>
@@ -491,6 +491,7 @@ function setLang(l){
   document.querySelectorAll('[data-pt]').forEach(el=>{el.innerHTML=l==='en'?el.dataset.en:el.dataset.pt});
   document.querySelectorAll('img[data-alt-pt]').forEach(im=>{im.alt=l==='en'?im.dataset.altEn:im.dataset.altPt});
   foot.innerHTML=FOOT[l];
+  document.querySelectorAll('a[href*="aulas-marcelo-demo/"]').forEach(a=>{a.href='https://melissalopesm.github.io/aulas-marcelo-demo/?lang='+l});
   langBtn.textContent=l==='en'?'PT':'EN';langBtn.setAttribute('aria-label',l==='en'?'Ver em português':'View in English');
   try{localStorage.setItem('lang',l)}catch(e){}
 }

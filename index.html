@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Melissa Lopes — web developer & creative coder</title>
+<title>Melissa Lopes — desenvolvedora web e creative coder</title>
 <meta name="description" content="Portfólio de Melissa Lopes, desenvolvedora front-end júnior e creative coder em São Paulo. Código que vira arte generativa.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://melissalopesm.github.io/">
-<meta property="og:image" content="https://melissalopesm.github.io/imagens/preview.png">
+<meta property="og:image" content="https://melissalopesm.github.io/imagens/preview-pt.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:title" content="Melissa Lopes — web developer & creative coder">
+<meta property="og:title" content="Melissa Lopes — desenvolvedora web e creative coder">
 <meta property="og:description" content="Código que vira arte generativa. Front-end com caimento perfeito.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,6 +155,8 @@ nav ul button:hover{background:var(--pink);color:#fff}
 nav ul a.in{background:var(--pink);color:#fff;font-weight:600;border-radius:999px;padding:5px 13px}
 nav ul a.in:hover{color:#fff;opacity:.85}
 @media(max-width:620px){nav .wrap{padding:0 14px}nav ul{gap:9px}nav ul a.in{padding:4px 9px}nav ul li:has(a[href="#sobre"]),nav ul li:has(a[href="#stack"]),nav ul li:has(a[href="#destaque"]){display:none}}
+#lb .x::before{content:"×"}
+dialog#lb:not([open]){display:none}
 </style>
 </head>
 <body>
@@ -168,7 +170,7 @@ nav ul a.in:hover{color:#fff;opacity:.85}
   <div class="wrap">
     <div class="tag">// São Paulo, Brasil</div>
     <h1>Melissa<br><em>Lopes</em></h1>
-    <p class="lead">Web developer &amp; creative coder. Transformo código em arte generativa e construo front-ends com caimento perfeito.</p>
+    <p class="lead">Desenvolvedora web e creative coder. Transformo código em arte generativa e construo front-ends com caimento perfeito.</p>
     <span class="seek">✦ <b>Desenvolvedora front-end júnior</b> em busca de oportunidades</span>
     <div class="cta">
       <a class="btn fill" href="#projetos">Ver projetos</a>
@@ -199,7 +201,6 @@ nav ul a.in:hover{color:#fff;opacity:.85}
   <p class="sub reveal">Um sistema real, em uso no dia a dia de uma empresa.</p>
   <div class="feature reveal">
     <div>
-      <span class="badge">sistema de gestão de produção</span>
       <h3>Sistema de produção para confecção de moda: do pedido de corte ao estoque</h3>
       <p><b>O desafio:</b> acompanhar cada lote da confecção quando as informações estavam espalhadas em fichas de papel, planilhas e conversas.</p>
       <p><b>A solução:</b> um sistema único, com uma ficha que acompanha o lote em todas as etapas. Cada informação é digitada uma vez e aparece onde for necessária. A interface funciona em português, em 中文 ou nos dois idiomas ao mesmo tempo, para a equipe do Brasil e da China.</p>
@@ -244,25 +245,6 @@ nav ul a.in:hover{color:#fff;opacity:.85}
       </div>
       <small>Computador (Windows) e celular (Android), a partir do mesmo código. Quantidades e códigos de produção foram desfocados. Clique em uma imagem para ampliar.</small>
     </div>
-  </div>
-  <div class="feature alt reveal">
-    <div>
-      <span class="badge">IA · segurança · em preparação</span>
-      <h3>Central de Agentes: IA que ajuda, sem tocar na produção</h3>
-      <p><b>A ideia:</b> usar agentes de IA na manutenção do sistema (revisar segurança, testar e documentar) sem que eles tenham acesso a dados reais, a segredos ou ao banco de produção.</p>
-      <p><b>O que já existe:</b> arquitetura, matriz de permissões por agente, projeto de segurança e ferramentas testadas com dados fictícios. Nenhum agente está ligado ainda: o primeiro só entra depois que os testes de bloqueio passarem.</p>
-      <div class="chips">
-        <span class="chip">Node.js</span><span class="chip">PowerShell</span><span class="chip">agentes de IA</span><span class="chip">políticas de acesso</span>
-      </div>
-      <p class="note">// repositório privado.</p>
-    </div>
-    <ul class="rules" aria-label="Regras da central">
-      <li>Nenhum acesso a dados reais, segredos ou produção</li>
-      <li>Agentes só leem e entregam um relatório</li>
-      <li>Uma pessoa sempre confere e decide</li>
-      <li>Verificação de segredos antes de cada commit</li>
-      <li>Botão para parar tudo</li>
-    </ul>
   </div>
 </div></section>
 
@@ -334,6 +316,25 @@ nav ul a.in:hover{color:#fff;opacity:.85}
       </div>
     </div>
   </div>
+  <div class="feature alt reveal">
+    <div>
+      <span class="badge">IA · segurança · em preparação</span>
+      <h3>Central de Agentes: IA que ajuda, sem tocar na produção</h3>
+      <p><b>A ideia:</b> usar agentes de IA na manutenção do sistema (revisar segurança, testar e documentar) sem que eles tenham acesso a dados reais, a segredos ou ao banco de produção.</p>
+      <p><b>O que já existe:</b> arquitetura, matriz de permissões por agente, projeto de segurança e ferramentas testadas com dados fictícios. Nenhum agente está ligado ainda: o primeiro só entra depois que os testes de bloqueio passarem.</p>
+      <div class="chips">
+        <span class="chip">Node.js</span><span class="chip">PowerShell</span><span class="chip">agentes de IA</span><span class="chip">políticas de acesso</span>
+      </div>
+      <p class="note">// repositório privado.</p>
+    </div>
+    <ul class="rules" aria-label="Regras da central">
+      <li>Nenhum acesso a dados reais, segredos ou produção</li>
+      <li>Agentes só leem e entregam um relatório</li>
+      <li>Uma pessoa sempre confere e decide</li>
+      <li>Verificação de segredos antes de cada commit</li>
+      <li>Botão para parar tudo</li>
+    </ul>
+  </div>
 </div></section>
 
 <section id="stack"><div class="wrap">
@@ -359,7 +360,7 @@ nav ul a.in:hover{color:#fff;opacity:.85}
 
 <footer>© <span id="y"></span> Melissa Lopes · feito com código e 💗</footer>
 
-<dialog id="lb" aria-label="Imagem ampliada"><button class="x" type="button" aria-label="Fechar">×</button><img alt=""><div class="t"></div></dialog>
+<dialog id="lb" aria-label="Imagem ampliada"><button class="x" type="button" aria-label="Fechar"></button><img alt=""><div class="t"></div></dialog>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 // reveal on scroll
@@ -404,7 +405,7 @@ const I18N=new Map([
   ["projetos","projects"],
   ["contato","contact"],
   ["// São Paulo, Brasil","// São Paulo, Brazil"],
-  ["Web developer &amp; creative coder. Transformo código em arte generativa e construo front-ends com caimento perfeito.","Web developer &amp; creative coder. I turn code into generative art and build front-ends with a perfect fit."],
+  ["Desenvolvedora web e creative coder. Transformo código em arte generativa e construo front-ends com caimento perfeito.","Web developer &amp; creative coder. I turn code into generative art and build front-ends with a perfect fit."],
   ["✦ <b>Desenvolvedora front-end júnior</b> em busca de oportunidades","✦ <b>Junior front-end developer</b> looking for opportunities"],
   ["Ver projetos","View projects"],
   ["mova o mouse (ou toque) para desenhar ✦","move your mouse (or touch) to draw ✦"],
@@ -501,6 +502,7 @@ function setLang(l){
   document.documentElement.lang=l==='en'?'en':'pt-BR';
   document.querySelectorAll('[data-pt]').forEach(el=>{el.innerHTML=l==='en'?el.dataset.en:el.dataset.pt});
   document.querySelectorAll('img[data-alt-pt]').forEach(im=>{im.alt=l==='en'?im.dataset.altEn:im.dataset.altPt});
+  document.title=l==='en'?'Melissa Lopes — web developer & creative coder':'Melissa Lopes — desenvolvedora web e creative coder';
   foot.innerHTML=FOOT[l];
   document.querySelectorAll('a[href*="github.io/aulas-marcelo-demo"]').forEach(a=>{a.href='https://melissalopesm.github.io/aulas-marcelo-demo/?lang='+l});
   document.querySelectorAll('a[data-case]').forEach(a=>{a.href='https://github.com/Melissalopesm/aulas-marcelo-demo/blob/main/case-study/'+(l==='en'?'README.md':'pt-BR.md')});

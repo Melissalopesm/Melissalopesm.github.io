@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melissa Lopes — web developer & creative coder</title>
+<meta name="description" content="Portfólio de Melissa Lopes, web developer e creative coder em São Paulo. Código que vira arte generativa.">
+<meta property="og:title" content="Melissa Lopes — web developer & creative coder">
+<meta property="og:description" content="Código que vira arte generativa. Front-end com caimento perfeito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff7fb; --ink:#2a1020; --muted:#7a5568; --pink:#ff1493; --soft:#ff69b4; --blush:#ffc2dd; --card:#ffffff; --line:#f3d3e3;
+  --serif:'Fraunces',Georgia,serif; --mono:'Fira Code',monospace; --sans:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#190a14; --ink:#ffeaf4; --muted:#c79bb3; --card:#26101e; --line:#4a2038; --blush:#5a2342}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:var(--mono);font-weight:600;text-decoration:none;color:var(--pink)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--pink)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+#sketch{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;pointer-events:none}
+.hero .wrap *{pointer-events:auto}
+.tag{font-family:var(--mono);color:var(--pink);font-size:.9rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,8vw,6rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 18px}
+h1 em{color:var(--pink);font-weight:500}
+.lead{max-width:540px;font-size:1.15rem;color:var(--muted)}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:2px solid var(--pink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--pink);color:#fff}
+.hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+section{padding:96px 0}
+h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:10px}
+h2 span{color:var(--pink)}
+.sub{color:var(--muted);max-width:600px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-5px);border-color:var(--soft);box-shadow:0 14px 34px -14px color-mix(in srgb,var(--pink) 45%,transparent)}
+.card h3{font-family:var(--serif);font-size:1.3rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:.74rem;padding:3px 10px;border-radius:999px;background:var(--blush);color:var(--ink)}
+.go{font-family:var(--mono);font-size:.8rem;color:var(--pink)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav ul{gap:14px;font-size:.82rem}}
+.about p{margin-bottom:14px;color:var(--muted);font-size:1.05rem}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;font-family:var(--mono);font-size:.85rem;list-style:none}
+.facts li{padding:8px 0;border-bottom:1px dashed var(--line)}
+.facts li:last-child{border:0}
+.facts b{color:var(--pink);font-weight:600}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills .chip{font-size:.85rem;padding:7px 16px}
+.contact{text-align:center}
+.contact .sub{margin-inline:auto}
+.contact .cta{justify-content:center}
+footer{padding:28px 0 40px;text-align:center;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">&lt;lissa/&gt;</a>
+  <ul><li><a href="#sobre">sobre</a></li><li><a href="#projetos">projetos</a></li><li><a href="#stack">stack</a></li><li><a href="#contato">contato</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <canvas id="sketch" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="tag">// São Paulo, Brasil</div>
+    <h1>Melissa<br><em>Lopes</em></h1>
+    <p class="lead">Web developer &amp; creative coder. Transformo código em arte generativa e construo front-ends com caimento perfeito.</p>
+    <div class="cta">
+      <a class="btn fill" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://github.com/Melissalopesm" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <div class="hint">mova o mouse (ou toque) para desenhar ✦</div>
+</header>
+
+<section id="sobre"><div class="wrap about">
+  <div class="reveal">
+    <h2>Sobre <span>mim</span></h2>
+    <p>Gosto de projetos em que o código vira visual: sketches interativos, física na web, visualização de dados e experimentos generativos.</p>
+    <p>Estudo Ciência da Computação e meu cantinho de estudos tem muito de p5.js, Processing e Matter.js, além do dia a dia construindo para a web, com HTML, CSS, JavaScript e Ruby on Rails.</p>
+    <p>Atualmente toco a <b style="color:var(--pink)">Lissa.labs</b> e estou aberta a oportunidades.</p>
+  </div>
+  <ul class="facts reveal">
+    <li><b>local</b> São Paulo, SP</li>
+    <li><b>foco</b> front-end + creative coding</li>
+    <li><b>estudando</b> Ciência da Computação</li>
+    <li><b>status</b> aberta a oportunidades</li>
+  </ul>
+</div></section>
+
+<section id="projetos"><div class="wrap">
+  <h2 class="reveal">Projetos <span>&amp; estudos</span></h2>
+  <p class="sub reveal">Direto do meu GitHub: repositórios onde eu aprendo, experimento e construo.</p>
+  <div class="grid">
+    <a class="card reveal" href="https://github.com/Melissalopesm/Estudos-criativos" target="_blank" rel="noopener">
+      <h3>Programação Criativa</h3>
+      <p>Estudos do curso de Alexandre Villares e Monica Rizzolli: arte e código juntos, do traço ao sketch.</p>
+      <div class="chips"><span class="chip">creative coding</span><span class="chip">arte generativa</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+    <a class="card reveal" href="https://github.com/Melissalopesm/Processing" target="_blank" rel="noopener">
+      <h3>Processing</h3>
+      <p>Meu laboratório de sketches em Processing: formas, movimento e interação.</p>
+      <div class="chips"><span class="chip">Processing</span><span class="chip">visual</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+    <a class="card reveal" href="https://github.com/Melissalopesm/Creative-Coding-YT" target="_blank" rel="noopener">
+      <h3>Creative Coding YT</h3>
+      <p>Exercícios e códigos acompanhando cursos de creative coding no YouTube.</p>
+      <div class="chips"><span class="chip">p5.js</span><span class="chip">JavaScript</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+    <a class="card reveal" href="https://github.com/Melissalopesm/Origamid" target="_blank" rel="noopener">
+      <h3>Origamid</h3>
+      <p>Projetos e exercícios de front-end feitos durante os cursos da plataforma Origamid.</p>
+      <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+    <a class="card reveal" href="https://github.com/Melissalopesm/Rails-Task-Manager" target="_blank" rel="noopener">
+      <h3>Rails Task Manager</h3>
+      <p>Gerenciador de tarefas full-stack, exercício do bootcamp, com Ruby on Rails.</p>
+      <div class="chips"><span class="chip">Ruby</span><span class="chip">Rails</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+    <a class="card reveal" href="https://github.com/Melissalopesm/Melissalopesm" target="_blank" rel="noopener">
+      <h3>README do perfil</h3>
+      <p>Meu perfil do GitHub virou um ateliê gamer: uma gatinha costureira reage às minhas contribuições da semana.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">SVG</span><span class="chip">GitHub Actions</span></div>
+      <span class="go">ver repositório →</span>
+    </a>
+  </div>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <h2 class="reveal">Minha <span>stack</span></h2>
+  <p class="sub reveal">O que uso e estudo no dia a dia.</p>
+  <div class="skills reveal">
+    <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+    <span class="chip">p5.js</span><span class="chip">Processing</span><span class="chip">Matter.js</span>
+    <span class="chip">Ruby</span><span class="chip">Ruby on Rails</span><span class="chip">Python</span><span class="chip">Git &amp; GitHub</span>
+  </div>
+</div></section>
+
+<section id="contato" class="contact"><div class="wrap">
+  <h2 class="reveal">Vamos <span>conversar?</span></h2>
+  <p class="sub reveal">Tem um projeto, uma vaga ou só quer trocar ideia sobre arte e código? Me chama.</p>
+  <div class="cta reveal">
+    <a class="btn fill" href="https://www.linkedin.com/in/melissalopesm/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Melissalopesm" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://twitter.com/melissalopesm" target="_blank" rel="noopener">Twitter</a>
+  </div>
+</div></section>
+
+<footer>© <span id="y"></span> Melissa Lopes · feito com código e 💗</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// generative hero: particles drawn toward the pointer
+const c=document.getElementById('sketch'),x=c.getContext('2d');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,P=[],m={x:-999,y:-999},dpr=Math.min(devicePixelRatio||1,2);
+const cols=['#ff1493','#ff69b4','#ffb6d9','#ff85c0'];
+function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+  const n=Math.round(Math.min(130,W*H/9000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:0,vy:0,r:3+Math.random()*9,c:cols[Math.random()*cols.length|0],a:Math.random()*6.28}))}
+addEventListener('resize',size);size();
+const move=e=>{const r=c.getBoundingClientRect(),t=e.touches?e.touches[0]:e;m.x=t.clientX-r.left;m.y=t.clientY-r.top};
+addEventListener('pointermove',move);addEventListener('touchmove',move,{passive:true});
+function frame(t){
+  x.clearRect(0,0,W,H);
+  for(const p of P){
+    p.a+=.004;
+    p.vx+=Math.cos(p.a+p.y*.004)*.02;p.vy+=Math.sin(p.a+p.x*.004)*.02;
+    const dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);
+    if(d<220){p.vx+=dx/d*.12;p.vy+=dy/d*.12}
+    p.vx*=.95;p.vy*=.95;p.x+=p.vx;p.y+=p.vy;
+    if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;if(p.y<-20)p.y=H+20;if(p.y>H+20)p.y=-20;
+  }
+  x.lineWidth=1;
+  for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){
+    const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+    if(d<90){x.strokeStyle='rgba(255,105,180,'+(.28*(1-d/90))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}
+  }
+  for(const p of P){x.globalAlpha=.55;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}
+  x.globalAlpha=1;
+  if(!reduce)requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

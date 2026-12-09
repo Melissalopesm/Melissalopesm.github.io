@@ -132,10 +132,10 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
 .card.wide ul{list-style:none;padding:0;color:var(--muted);font-size:.92rem}
 .card.wide li{padding:2px 0 2px 16px;position:relative}
 .card.wide li::before{content:"●";position:absolute;left:0;color:var(--soft);font-size:.55rem;top:.55em}
-.card.wide .thumbs{display:flex;gap:12px;flex:none;width:min(46%,420px)}
-.card.wide .thumbs a{flex:1;display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;transition:transform .2s}
+.card.wide .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:none;width:min(48%,460px)}
+.card.wide .thumbs a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;transition:transform .2s}
 .card.wide .thumbs a:hover{transform:translateY(-3px)}
-.card.wide .thumbs img{display:block;width:100%;height:auto}
+.card.wide .thumbs img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .card.wide .note{font-family:var(--mono);font-size:.76rem;color:var(--muted)}
 .card.wide .links{display:flex;flex-wrap:wrap;gap:10px}
 .card.wide .links .btn{padding:9px 18px;font-size:.9rem}
@@ -306,6 +306,10 @@ dialog#lb::backdrop{background:rgba(25,10,20,.82);backdrop-filter:blur(4px)}
       <div class="thumbs">
         <a href="imagens/aulas-agendamento.jpg" data-zoom><img src="imagens/aulas-agendamento.jpg" alt="Tela de agendamento: idioma, tipo de aula, dia e horário" loading="lazy" width="1400" height="1051"></a>
         <a href="imagens/aulas-cadastro.jpg" data-zoom><img src="imagens/aulas-cadastro.jpg" alt="Tela de cadastro do aluno com aceite da política de privacidade" loading="lazy" width="1400" height="875"></a>
+        <a href="imagens/aulas-area-do-aluno.jpg" data-zoom><img src="imagens/aulas-area-do-aluno.jpg" alt="Área do aluno: próximas aulas, situação dos pagamentos e chave Pix" loading="lazy" width="1400" height="875"></a>
+        <a href="imagens/aulas-professor-agenda.jpg" data-zoom><img src="imagens/aulas-professor-agenda.jpg" alt="Painel do professor: agenda com aulas para marcar presença e registrar pagamento" loading="lazy" width="1400" height="875"></a>
+        <a href="imagens/aulas-professor-financeiro.jpg" data-zoom><img src="imagens/aulas-professor-financeiro.jpg" alt="Financeiro do mês: recebido, aulas dadas e valores em aberto" loading="lazy" width="1400" height="875"></a>
+        <a href="imagens/aulas-professor-horarios.jpg" data-zoom><img src="imagens/aulas-professor-horarios.jpg" alt="Grade semanal de horários de atendimento do professor" loading="lazy" width="1400" height="875"></a>
       </div>
     </div>
   </div>

@@ -316,25 +316,6 @@ dialog#lb:not([open]){display:none}
       </div>
     </div>
   </div>
-  <div class="feature alt reveal">
-    <div>
-      <span class="badge">IA · segurança · em preparação</span>
-      <h3>Central de Agentes: IA que ajuda, sem tocar na produção</h3>
-      <p><b>A ideia:</b> usar agentes de IA na manutenção do sistema (revisar segurança, testar e documentar) sem que eles tenham acesso a dados reais, a segredos ou ao banco de produção.</p>
-      <p><b>O que já existe:</b> arquitetura, matriz de permissões por agente, projeto de segurança e ferramentas testadas com dados fictícios. Nenhum agente está ligado ainda: o primeiro só entra depois que os testes de bloqueio passarem.</p>
-      <div class="chips">
-        <span class="chip">Node.js</span><span class="chip">PowerShell</span><span class="chip">agentes de IA</span><span class="chip">políticas de acesso</span>
-      </div>
-      <p class="note">// repositório privado.</p>
-    </div>
-    <ul class="rules" aria-label="Regras da central">
-      <li>Nenhum acesso a dados reais, segredos ou produção</li>
-      <li>Agentes só leem e entregam um relatório</li>
-      <li>Uma pessoa sempre confere e decide</li>
-      <li>Verificação de segredos antes de cada commit</li>
-      <li>Botão para parar tudo</li>
-    </ul>
-  </div>
 </div></section>
 
 <section id="stack"><div class="wrap">
@@ -448,18 +429,6 @@ const I18N=new Map([
   ["Celular: tarefas","Mobile: tasks"],
   ["Celular: mensagens","Mobile: messages"],
   ["Computador (Windows) e celular (Android), a partir do mesmo código. Quantidades e códigos de produção foram desfocados. Clique em uma imagem para ampliar.","Desktop (Windows) and mobile (Android), from the same codebase. Production quantities and codes were blurred. Click an image to enlarge."],
-  ["IA · segurança · em preparação","AI · security · in preparation"],
-  ["Central de Agentes: IA que ajuda, sem tocar na produção","Agent Hub: AI that helps without touching production"],
-  ["<b>A ideia:</b> usar agentes de IA na manutenção do sistema (revisar segurança, testar e documentar) sem que eles tenham acesso a dados reais, a segredos ou ao banco de produção.","<b>The idea:</b> use AI agents to maintain the system (review security, test and document) without giving them access to real data, secrets or the production database."],
-  ["<b>O que já existe:</b> arquitetura, matriz de permissões por agente, projeto de segurança e ferramentas testadas com dados fictícios. Nenhum agente está ligado ainda: o primeiro só entra depois que os testes de bloqueio passarem.","<b>What exists so far:</b> architecture, a per-agent permission matrix, a security design and tools tested with fictitious data. No agent is turned on yet: the first one only goes live after the blocking tests pass."],
-  ["agentes de IA","AI agents"],
-  ["políticas de acesso","access policies"],
-  ["// repositório privado.","// private repository."],
-  ["Nenhum acesso a dados reais, segredos ou produção","No access to real data, secrets or production"],
-  ["Agentes só leem e entregam um relatório","Agents only read and deliver a report"],
-  ["Uma pessoa sempre confere e decide","A person always reviews and decides"],
-  ["Verificação de segredos antes de cada commit","Secret scanning before every commit"],
-  ["Botão para parar tudo","Kill switch to stop everything"],
   ["Projetos <span>&amp; estudos</span>","Projects <span>&amp; studies</span>"],
   ["Direto do meu GitHub: repositórios onde eu aprendo, experimento e construo.","Straight from my GitHub: repositories where I learn, experiment and build."],
   ["Programação Criativa","Creative Programming"],
